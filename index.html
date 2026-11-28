@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CityHub | دليل المدينة الذكية</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="topbar">
+
+    <a href="index.html" class="brand">
+        <span class="brand-icon">🏙️</span>
+        <span>CityHub</span>
+    </a>
+
+    <nav>
+
+        <a href="index.html" class="active">
+            الرئيسية
+        </a>
+
+        <a href="places.html">
+            دليل المدينة
+        </a>
+
+        <a href="map.html">
+            الخريطة
+        </a>
+
+        <a href="news.html">
+            الأخبار
+        </a>
+
+        <a href="events.html">
+            الفعاليات
+        </a>
+
+    </nav>
+
+    <a href="login.html" class="login-btn">
+        تسجيل الدخول
+    </a>
+
+</header>
+
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            منصة المدينة الرقمية
+        </span>
+
+        <h1>
+            كل ما تحتاجه في مدينتك
+            <br>
+
+            <span>
+                في مكان واحد.
+            </span>
+        </h1>
+
+        <p>
+            اكتشف الأماكن والخدمات والمؤسسات،
+            تابع الأخبار والفعاليات،
+            وأرسل البلاغات بسهولة.
+        </p>
+
+
+        <!-- SEARCH -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="homeSearch"
+                placeholder="ابحث عن مستشفى، مطعم، مدرسة، سوق..."
+            >
+
+            <button onclick="searchPlaces()">
+                🔎 بحث
+            </button>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+
+        <div class="quick-links">
+
+            <a href="places.html?cat=health">
+                🏥 الصحة
+            </a>
+
+            <a href="places.html?cat=education">
+                🎓 التعليم
+            </a>
+
+            <a href="places.html?cat=shopping">
+                🛒 الأسواق
+            </a>
+
+            <a href="places.html?cat=food">
+                🍽️ المطاعم
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- HERO CARD -->
+
+    <div class="hero-card">
+
+        <div class="city-orb">
+            🌆
+        </div>
+
+        <strong>
+            ماذا يحدث الآن؟
+        </strong>
+
+        <p>
+            توجد 3 تنبيهات جديدة في المدينة.
+        </p>
+
+        <a href="news.html">
+            مشاهدة التنبيهات ←
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="section">
+
+    <div class="section-head">
+
+        <div>
+
+            <span class="eyebrow">
+                استكشف
+            </span>
+
+            <h2>
+                أقسام المدينة
+            </h2>
+
+        </div>
+
+        <a href="places.html">
+            عرض الكل ←
+        </a>
+
+    </div>
+
+
+    <div class="category-grid">
+
+
+        <!-- HEALTH -->
+
+        <a
+            href="places.html?cat=health"
+            class="category-card"
+        >
+
+            <b>🏥</b>
+
+            <span>
+                الصحة
+            </span>
+
+            <small>
+                مستشفيات · أطباء · صيدليات
+            </small>
+
+        </a>
+
+
+        <!-- EDUCATION -->
+
+        <a
+            href="places.html?cat=education"
+            class="category-card"
+        >
+
+            <b>🎓</b>
+
+            <span>
+                التعليم
+            </span>
+
+            <small>
+                مدارس · جامعات · معاهد
+            </small>
+
+        </a>
+
+
+        <!-- SHOPPING -->
+
+        <a
+            href="places.html?cat=shopping"
+            class="category-card"
+        >
+
+            <b>🛍️</b>
+
+            <span>
+                التسوق
+            </span>
+
+            <small>
+                أسواق · محلات · مراكز
+            </small>
+
+        </a>
+
+
+        <!-- FOOD -->
+
+        <a
+            href="places.html?cat=food"
+            class="category-card"
+        >
+
+            <b>🍽️</b>
+
+            <span>
+                الطعام
+            </span>
+
+            <small>
+                مطاعم · مقاهي · مخابز
+            </small>
+
+        </a>
+
+
+        <!-- TRANSPORT -->
+
+        <a
+            href="places.html?cat=transport"
+            class="category-card"
+        >
+
+            <b>🚕</b>
+
+            <span>
+                المواصلات
+            </span>
+
+            <small>
+                مواقف · وقود · نقل
+            </small>
+
+        </a>
+
+
+        <!-- TOURISM -->
+
+        <a
+            href="places.html?cat=tourism"
+            class="category-card"
+        >
+
+            <b>🌳</b>
+
+            <span>
+                السياحة
+            </span>
+
+            <small>
+                حدائق · أماكن تاريخية
+            </small>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= NEWS + ALERTS ================= -->
+
+<section class="section split">
+
+    <div>
+
+        <div class="section-head">
+
+            <div>
+
+                <span class="eyebrow">
+                    آخر المستجدات
+                </span>
+
+                <h2>
+                    أخبار المدينة
+                </h2>
+
+            </div>
+
+            <a href="news.html">
+                كل الأخبار ←
+            </a>
+
+        </div>
+
+
+        <div class="news-list">
+
+
+            <article class="news-card">
+
+                <div class="news-img">
+                    📰
+                </div>
+
+                <div>
+
+                    <span class="tag">
+                        خدمات
+                    </span>
+
+                    <h3>
+                        بدء أعمال صيانة الطريق الرئيسي
+                    </h3>
+
+                    <p>
+                        تعلن إدارة المدينة عن أعمال صيانة
+                        في المنطقة المركزية.
+                    </p>
+
+                    <small>
+                        منذ ساعتين
+                    </small>
+
+                </div>
+
+            </article>
+
+
+            <article class="news-card">
+
+                <div class="news-img">
+                    🎭
+                </div>
+
+                <div>
+
+                    <span class="tag">
+                        فعاليات
+                    </span>
+
+                    <h3>
+                        فعالية ثقافية جديدة هذا الأسبوع
+                    </h3>
+
+                    <p>
+                        أمسية ثقافية مفتوحة لسكان المدينة.
+                    </p>
+
+                    <small>
+                        أمس
+                    </small>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- ALERTS -->
+
+    <aside class="alert-panel">
+
+        <span class="eyebrow">
+            تنبيهات
+        </span>
+
+        <h2>
+            تنبيهات مهمة
+        </h2>
+
+
+        <div class="alert">
+
+            <b>
+                💧 انقطاع المياه
+            </b>
+
+            <span>
+                منطقة المركز · 10:00 - 14:00
+            </span>
+
+        </div>
+
+
+        <div class="alert">
+
+            <b>
+                🚧 طريق مغلق
+            </b>
+
+            <span>
+                شارع البلدية · حتى مساء اليوم
+            </span>
+
+        </div>
+
+
+        <a
+            href="news.html"
+            class="outline-btn"
+        >
+            كل التنبيهات
+        </a>
+
+    </aside>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="section">
+
+    <div class="section-head">
+
+        <div>
+
+            <span class="eyebrow">
+                خدمة المجتمع
+            </span>
+
+            <h2>
+                خدمات سريعة
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <div class="service-grid">
+
+
+        <a
+            href="reports.html"
+            class="service"
+        >
+
+            <b>🚨</b>
+
+            <span>
+                أرسل بلاغاً
+            </span>
+
+            <small>
+                أبلغ عن مشكلة في المدينة
+            </small>
+
+        </a>
+
+
+        <a
+            href="map.html"
+            class="service"
+        >
+
+            <b>🗺️</b>
+
+            <span>
+                افتح الخريطة
+            </span>
+
+            <small>
+                اكتشف الأماكن القريبة
+            </small>
+
+        </a>
+
+
+        <a
+            href="jobs.html"
+            class="service"
+        >
+
+            <b>💼</b>
+
+            <span>
+                فرص العمل
+            </span>
+
+            <small>
+                وظائف متاحة في المدينة
+            </small>
+
+        </a>
+
+
+        <a
+            href="lost-found.html"
+            class="service"
+        >
+
+            <b>📦</b>
+
+            <span>
+                المفقودات
+            </span>
+
+            <small>
+                مفقودات وموجودات
+            </small>
+
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div>
+
+        <b>
+            CityHub
+        </b>
+
+        <p>
+            دليل المدينة الذكية.
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <a href="important-numbers.html">
+            أرقام مهمة
+        </a>
+
+        <a href="login.html">
+            حساب المؤسسة
+        </a>
+
+        <a href="dashboard.html">
+            لوحة الإدارة
+        </a>
+
+    </div>
+
+</footer>
+
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
